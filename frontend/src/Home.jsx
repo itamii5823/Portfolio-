@@ -397,7 +397,7 @@ function App() {
           </a>
 
           <a
-            href="https://github.com/itamii5823"
+            href="https://github.com/sahill1249"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 sm:px-8 py-3 border border-white/10 rounded-lg hover:bg-white/5 transition"
