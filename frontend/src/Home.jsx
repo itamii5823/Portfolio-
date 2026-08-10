@@ -17,7 +17,7 @@ function App() {
       ],
       tech: "React • Node.js • Express • MongoDB • Tailwind CSS",
       code: "https://github.com/itamii5823/E-COMMERCE-WEBSITE",
-      live: "",
+      live: "https://e-commerce-website-fawn-two.vercel.app/",
     },
     {
       title: "Book Management Platform",
