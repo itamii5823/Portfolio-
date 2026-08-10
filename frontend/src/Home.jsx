@@ -16,7 +16,7 @@ function App() {
         "Structured MERN architecture with reusable components and routes",
       ],
       tech: "React • Node.js • Express • MongoDB • Tailwind CSS",
-      code: "https://github.com/itamii5823/E-COMMERCE-WEBSITE",
+      code: "https://github.com/sahill1249/E-COMMERCE-WEBSITE",
       live: "https://e-commerce-website-fawn-two.vercel.app/",
     },
     {
@@ -28,7 +28,7 @@ function App() {
         "Responsive React frontend with reusable UI structure",
       ],
       tech: "React • Node.js • Express • MongoDB • Tailwind CSS",
-      code: "https://github.com/itamii5823/bookwebsite",
+      code: "https://github.com/sahill1249/bookwebsite",
       live: "https://bookwebsite-eta.vercel.app/",
     },
   ];
@@ -203,7 +203,7 @@ function App() {
           </Link>
 
           <a
-            href="https://github.com/itamii5823"
+            href="https://github.com/sahill1249"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 sm:px-6 py-3 border border-white/10 rounded-lg hover:bg-white/5 transition"
